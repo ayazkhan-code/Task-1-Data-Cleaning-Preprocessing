@@ -1,0 +1,9 @@
+Metric,Value
+Original Rows,891
+Original Columns,12
+Cleaned Rows,891
+Cleaned Columns,10
+Missing Values Before,866
+Missing Values After,0
+Duplicate Rows After Cleaning,113
+Rows in IQR Filtered Dataset,585
